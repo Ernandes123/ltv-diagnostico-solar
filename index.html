@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!--BODYSTART-->
+<title>Diagnóstico Gratuito | LTV Company</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Diagnóstico gratuito da jornada de compra da sua empresa de energia solar com a LTV Company. Leva 2 minutos.">
+<meta property="og:title" content="Diagnóstico Gratuito da Jornada | LTV Company">
+<meta property="og:description" content="Descubra onde sua empresa de energia solar está perdendo clientes. Leva 2 minutos, 100% gratuito.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* Layout: uma coluna central sobre navy com aurora; cartão branco do formulário. Sistema de design LTV. */
+:root{
+  --navy-950:#040f33; --navy-900:#071a4d; --navy-800:#0b2766; --navy-600:#14409a;
+  --gold-500:#e3a52c; --gold-300:#f2c765; --gold-700:#885808;
+  --paper:#f2f5fb; --white:#ffffff; --ink:#0a1633; --ink-muted:#4a5878; --on-dark:#eef2fb; --on-dark-muted:#a9b6d6;
+  --line-light:#d9dfeb; --loss-ink:#a8243c; --wa:#25d366; --wa-ink:#05371c;
+  --font-display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --font-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;
+  --r-sm:8px;--r-md:14px;--r-lg:22px;--r-pill:999px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--font-body);font-size:17px;line-height:1.6;background:var(--navy-950);color:var(--on-dark);min-height:100vh;overflow-x:hidden}
+:focus-visible{outline:3px solid var(--gold-300);outline-offset:3px;border-radius:4px}
+h1,h3{font-family:var(--font-display);letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.fx{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.b1{width:520px;height:520px;left:-160px;top:-180px;background:radial-gradient(circle,#14409a,transparent 65%);animation:d1 18s ease-in-out infinite alternate}
+.b2{width:460px;height:460px;right:-160px;top:30%;background:radial-gradient(circle,rgba(227,165,44,.5),transparent 65%);animation:d2 22s ease-in-out infinite alternate}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 50% at 50% 20%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 50% at 50% 20%,#000 30%,transparent 75%)}
+@keyframes d1{to{transform:translate(120px,90px) scale(1.15)}}
+@keyframes d2{to{transform:translate(-110px,70px) scale(.9)}}
+.page{position:relative;z-index:1;max-width:560px;margin:0 auto;padding-top:calc(28px + env(safe-area-inset-top,0px));padding-bottom:calc(48px + env(safe-area-inset-bottom,0px));padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;justify-content:center;margin-bottom:28px}
+.wordmark{font-family:var(--font-display);font-weight:800;font-size:1.35rem;letter-spacing:.02em;color:var(--white);text-decoration:none;display:inline-flex;align-items:baseline;gap:7px}
+.wordmark span{font-size:.62em;font-weight:600;letter-spacing:.32em;color:var(--gold-500)}
+.intro{text-align:center;margin-bottom:24px;animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.who{display:inline-flex;align-items:center;gap:12px;padding:6px 16px 6px 6px;border-radius:var(--r-pill);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);font-size:.88rem;color:var(--on-dark-muted);margin-bottom:20px}
+.who img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--gold-500);background:#fff}
+.who b{color:var(--white);font-weight:650}
+.intro h1{font-size:clamp(2rem,7vw,2.8rem);font-weight:800;color:var(--white);margin-bottom:12px}
+.intro h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold-500),var(--gold-300) 40%,#fff3cf 50%,var(--gold-300) 60%,var(--gold-500));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s ease-in-out infinite}
+@keyframes shimmer{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.intro p{color:var(--on-dark-muted);max-width:44ch;margin:0 auto}
+.chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chips span{font-size:.8rem;font-weight:600;color:var(--gold-300);border:1px solid rgba(227,165,44,.4);border-radius:var(--r-pill);padding:5px 12px}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.form-card{background:var(--white);color:var(--ink);border-radius:var(--r-lg);padding:clamp(22px,5vw,34px);box-shadow:0 40px 80px -30px rgba(0,0,0,.7);animation:up .9s cubic-bezier(.2,.7,.2,1) .15s both;transition:box-shadow .4s}
+.form-card:focus-within{box-shadow:0 40px 80px -30px rgba(0,0,0,.7),0 0 0 3px rgba(227,165,44,.5)}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:var(--s4);min-width:0}
+.field label{font-size:.88rem;font-weight:650;color:var(--ink)}
+.field input,.field select{font:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1.5px solid var(--line-light);border-radius:var(--r-sm);padding:14px 16px;width:100%;min-width:0;transition:border-color .2s,background .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23071a4d' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px;padding-right:44px}
+.field input:focus,.field select:focus{outline:none;border-color:var(--navy-600);background:var(--white);box-shadow:0 0 0 4px rgba(20,64,154,.14)}
+.field input[aria-invalid="true"],.field select[aria-invalid="true"]{border-color:var(--loss-ink);background:#fff6f7}
+.field .err{font-size:.82rem;color:var(--loss-ink)}
+.field-row{display:grid;gap:0 var(--s3)}
+@media (min-width:520px){.field-row{grid-template-columns:1fr 1fr}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-body);font-weight:650;font-size:1.05rem;line-height:1.2;text-decoration:none;border-radius:var(--r-pill);padding:19px 28px;border:0;cursor:pointer;width:100%;margin-top:var(--s2);transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:var(--wa-ink);position:relative;overflow:hidden;box-shadow:0 12px 30px -12px rgba(37,211,102,.7)}
+.btn-wa::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:sheen 4.5s ease-in-out 2s infinite}
+@keyframes sheen{0%{left:-60%}22%,100%{left:130%}}
+.form-note{font-size:.8rem;color:var(--ink-muted);margin-top:var(--s3);text-align:center}
+.form-done{text-align:center;padding-block:var(--s5)}
+.form-done .ok{width:64px;height:64px;border-radius:50%;background:var(--wa);color:var(--wa-ink);display:grid;place-items:center;margin:0 auto var(--s4)}
+.form-done .ok svg{width:30px;height:30px}
+.form-done h3{font-size:1.6rem;margin-bottom:8px}
+.form-done p{margin:0 auto var(--s5);color:var(--ink-muted);max-width:36ch}
+.foot{text-align:center;color:var(--on-dark-muted);font-size:.82rem;margin-top:28px}
+.foot a{color:var(--on-dark);text-decoration:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<!--HEADEND-->
+</head>
+<body>
+<div class="fx" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="grid"></span></div>
+<main class="page">
+  <div class="top"><span class="wordmark">LTV <span>COMPANY</span></span></div>
+  <div class="intro">
+    <div class="who"><img src="data:image/jpeg;base64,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" alt="" width="38" height="38"><span>Com <b>Ernandes Alves</b> · +40 clientes atendidos</span></div>
+    <h1>Diagnóstico Gratuito da <em>Jornada da sua Empresa de Energia Solar</em></h1>
+    <p>Descubra em qual etapa sua empresa de energia solar está perdendo clientes e receba um plano sob medida com o Método DCE.</p>
+    <div class="chips"><span>Leva 2 minutos</span><span>R$ 0,00</span><span>Sem compromisso</span></div>
+  </div>
+  <div class="form-card" id="formulario">
+        <form id="lead-form" novalidate>
+          
+          <div class="field">
+            <label for="f-nome">Seu nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" required placeholder="Ex.: Maria Souza">
+            <span class="err" id="e-nome"></span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-whats">WhatsApp com DDD</label>
+              <input id="f-whats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(81) 90000-0000">
+              <span class="err" id="e-whats"></span>
+            </div>
+            <div class="field">
+              <label for="f-otica">Nome da empresa</label>
+              <input id="f-otica" name="otica" type="text" autocomplete="organization" required placeholder="Ex.: Sol Forte Energia">
+              <span class="err" id="e-otica"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-fat">Faturamento mensal da empresa</label>
+            <select id="f-fat" name="faturamento" required>
+              <option value="">Escolha uma faixa</option>
+              <option>Até R$ 30 mil</option>
+              <option>De R$ 30 mil a R$ 50 mil</option>
+              <option>De R$ 50 mil a R$ 100 mil</option>
+              <option>De R$ 100 mil a R$ 200 mil</option>
+              <option>Acima de R$ 200 mil</option>
+            </select>
+            <span class="err" id="e-fat"></span>
+          </div>
+          <div class="field">
+            <label for="f-etapa">Em qual etapa você sente que mais perde clientes?</label>
+            <select id="f-etapa" name="etapa" required>
+              <option value="">Escolha uma opção</option>
+              <option>Descoberta (pouca gente me encontra)</option>
+              <option>Atração (só me pedem preço)</option>
+              <option>Consideração (pouca presença digital)</option>
+              <option>Fechamento (proposta enviada sem retorno)</option>
+              <option>Apologia (pouca indicação e avaliação)</option>
+              <option>Ainda não sei</option>
+            </select>
+            <span class="err" id="e-etapa"></span>
+          </div>
+          <button class="btn btn-wa btn-lg" type="submit">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.1 2.9 1.1 3.4.9 4.1.8.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6l-.6-.3z"/></svg>
+            Enviar e abrir o WhatsApp
+          </button>
+          <p class="form-note">100% gratuito e sem compromisso. Seus dados são usados só para o contato da LTV Company.</p>
+        </form>
+        <div class="form-done" id="form-done" hidden>
+          <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>Cadastro recebido!</h3>
+          <p>Agora é só enviar a mensagem no WhatsApp para a nossa equipe iniciar o seu diagnóstico.</p>
+          <a class="btn btn-wa btn-lg" id="wa-done" href="#" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+        </div>
+      </div>
+  <p class="foot">LTV Company · Caruaru-PE · Atendemos todo o Brasil<br><a href="https://www.instagram.com/ltv.company/" target="_blank" rel="noopener">@ltv.company</a></p>
+</main>
+<script>
+/* ===== CONFIGURAÇÃO (edite aqui) ===== */
+var LTV_CONFIG = {
+  whatsapp: "5581996126765",
+  mensagemPadrao: "Olá! Vim pelo site da LTV Company e quero falar com um especialista.",
+  // Cole aqui a URL do App Script (termina em /exec) para salvar os cadastros na planilha:
+  planilhaUrl: "https://script.google.com/macros/s/AKfycbwk8gFu_UvzlxfQvXkkfGLcRVQDm-RbOhlmCsWhvd9ZaGskmQ88sSCYqTS_jlTk_B1B/exec",
+  pagina: "Formulário Diagnóstico Energia Solar (link direto)"
+};
+/* ===================================== */
+
+(function(){
+  function waLink(msg){ return "https://wa.me/" + LTV_CONFIG.whatsapp + "?text=" + encodeURIComponent(msg); }
+  function track(ev, data){
+    try { if (window.fbq) window.fbq("track", ev, data || {}); } catch(e){}
+    try { if (window.gtag) window.gtag("event", ev === "Lead" ? "generate_lead" : "contact", data || {}); } catch(e){}
+  }
+  document.querySelectorAll(".js-wa").forEach(function(a){
+    a.href = waLink(LTV_CONFIG.mensagemPadrao);
+    a.addEventListener("click", function(){ track("Contact", {origem: "botao_whatsapp"}); });
+  });
+
+  // UTM e origem
+  var qs = new URLSearchParams(location.search);
+  var utm = {};
+  ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){ utm[k] = qs.get(k) || ""; });
+
+  // máscara do WhatsApp
+  var whats = document.getElementById("f-whats");
+  whats.addEventListener("input", function(){
+    var d = whats.value.replace(/\D/g, "").slice(0, 11);
+    var out = d;
+    if (d.length > 2) out = "(" + d.slice(0,2) + ") " + d.slice(2);
+    if (d.length > 7) out = "(" + d.slice(0,2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(d.length - 4);
+    whats.value = out;
+  });
+
+  var form = document.getElementById("lead-form");
+  var fields = {
+    nome:   {el: document.getElementById("f-nome"),   err: "e-nome",   msg: "Digite seu nome."},
+    whats:  {el: whats,                                err: "e-whats",  msg: "Digite o WhatsApp com DDD (10 ou 11 números)."},
+    fat:    {el: document.getElementById("f-fat"),    err: "e-fat",    msg: "Escolha a faixa de faturamento."},
+    otica:  {el: document.getElementById("f-otica"),  err: "e-otica",  msg: "Digite o nome da empresa."},
+    etapa:  {el: document.getElementById("f-etapa"),  err: "e-etapa",  msg: "Escolha uma opção."}
+  };
+  function check(k){
+    var f = fields[k], v = f.el.value.trim(), ok = v.length > 1;
+    if (k === "whats") ok = /^\d{10,11}$/.test(v.replace(/\D/g, ""));
+    if (k === "etapa" || k === "fat") ok = v !== "";
+    f.el.setAttribute("aria-invalid", ok ? "false" : "true");
+    document.getElementById(f.err).textContent = ok ? "" : f.msg;
+    return ok;
+  }
+  Object.keys(fields).forEach(function(k){
+    fields[k].el.addEventListener("blur", function(){ if (fields[k].el.value) check(k); });
+  });
+
+  function salvarNaPlanilha(dados){
+    var url = LTV_CONFIG.planilhaUrl;
+    if (!url || url.indexOf("http") !== 0) return;
+    var body = new URLSearchParams(dados).toString();
+    try {
+      if (navigator.sendBeacon) {
+        var blob = new Blob([body], {type: "application/x-www-form-urlencoded"});
+        if (navigator.sendBeacon(url, blob)) return;
+      }
+    } catch(e){}
+    try { fetch(url, {method: "POST", mode: "no-cors", keepalive: true, headers: {"Content-Type": "application/x-www-form-urlencoded"}, body: body}); } catch(e){}
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var ok = true, first = null;
+    Object.keys(fields).forEach(function(k){ if (!check(k)) { ok = false; first = first || fields[k].el; } });
+    if (!ok) { first.focus(); return; }
+
+    var dados = {
+      data: new Date().toLocaleString("pt-BR"),
+      nome: fields.nome.el.value.trim(),
+      whatsapp: whats.value.trim(),
+      otica: fields.otica.el.value.trim(),
+      faturamento: fields.fat.el.value,
+      etapa: fields.etapa.el.value,
+      pagina: LTV_CONFIG.pagina,
+      utm_source: utm.utm_source, utm_medium: utm.utm_medium, utm_campaign: utm.utm_campaign,
+      utm_content: utm.utm_content, utm_term: utm.utm_term
+    };
+    salvarNaPlanilha(dados);
+    track("Lead", {content_name: LTV_CONFIG.pagina});
+
+    var msg = "Olá! Preenchi o formulário da LTV Company e quero meu Diagnóstico Gratuito da Jornada da minha empresa de energia solar.\n\n" +
+      "Nome: " + dados.nome + "\n" +
+      "WhatsApp: " + dados.whatsapp + "\n" +
+      "Empresa: " + dados.otica + "\n" +
+      "Faturamento mensal: " + dados.faturamento + "\n" +
+      "Etapa onde mais perco clientes: " + dados.etapa;
+    var link = waLink(msg);
+    document.getElementById("wa-done").href = link;
+    form.hidden = true;
+    document.getElementById("form-done").hidden = false;
+    var win = null;
+    try { win = window.open(link, "_blank"); } catch(err){}
+    /* se o navegador bloquear o pop-up, o botão "Abrir o WhatsApp" continua na tela */
+  });
+})();
+</script>
+<!--BODYEND-->
+</body>
+</html>
